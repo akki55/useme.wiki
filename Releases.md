@@ -1,4 +1,4 @@
-### 1. USE-ME1
+# 1. USE-ME 1.0 (first release)
 
 ## 1.1. Installation documents
 **[Installation documents](https://zenodo.org/record/345941#.WXIwt9PyvdR)** provide the first USE-ME release and the installation guidelines.
@@ -13,8 +13,10 @@ We report on the **[Empirical study](https://zenodo.org/record/398830#.WXIzENPyv
 
 The evaluation deliveries related to each DSL (project reports, USE-ME models), and ones related to participants (background and feedback questionnaire), as well as evaluation results, are attached in this data set. 
 
-### 1. USE-ME2
-The ongoing release which supports the guidelines and USE-ME semantical rules. 
+# 2. USE-ME 2.0 (second release)
+The ongoing project which supports the guidelines and USE-ME semantical rules.
 
+# 3. USE-ME & RADAL integration 
+The ongoing project which supports the integration of USE-ME with requirement analysis language RADAL, and provides a language for describing a DSL architecture.
 
 
